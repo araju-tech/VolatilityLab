@@ -1,0 +1,7 @@
+# VolatilityLab — use Python 3.12
+numpy>=1.26,<3
+pandas>=2.1,<4
+scipy>=1.11,<2
+yfinance>=0.2.50,<2
+plotly>=5.20,<8
+streamlit>=1.40,<2
