@@ -94,7 +94,7 @@ The `output/experiment/` folder contains scenario-level results, group summaries
 python -m streamlit run app.py
 ```
 
-Choose your saved snapshot from the sidebar. The dashboard requires a locally saved snapshot, so complete step 2 first.
+Choose your saved market snapshot or the bundled synthetic teaching demo from the sidebar. The demo works immediately after installation, without retrieving or publishing market quotes. It uses fictional Black–Scholes option prices with a deliberately constructed volatility skew and term structure. Its results are separate from the preliminary SPY experiment above. Regenerate it with `python generate_demo.py`.
 
 ## Repository structure
 
@@ -106,6 +106,8 @@ Choose your saved snapshot from the sidebar. The dashboard requires a locally sa
 | `taylor_pricing.py` | Taylor pricing approximations, error calculation, comparison charts |
 | `experiments.py` | Contract-level simulation and aggregation of numerical errors |
 | `app.py` | Streamlit dashboard |
+| `generate_demo.py` | Reproducible synthetic example generator |
+| `demo/` | Fictional option chain and model inputs for the public demo |
 
 Raw market snapshots, private environment files, and generated output are excluded from Git. Data is sourced via Yahoo Finance using yfinance; availability is subject to the provider.
 

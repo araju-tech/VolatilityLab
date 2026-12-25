@@ -1,0 +1,7 @@
+{
+  "ticker": "DEMO",
+  "spot": 100.0,
+  "rate": 0.04,
+  "div_yield": 0.01,
+  "timestamp": "2026-01-02T16:00:00-05:00"
+}
